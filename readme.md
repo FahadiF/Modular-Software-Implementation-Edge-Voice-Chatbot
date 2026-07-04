@@ -1,25 +1,10 @@
-> ## Project Status
+> ## Project Status & Thesis Summary
 >
-> This repository contains the original implementation developed as part of my Master's thesis at the University of Vaasa.
+> **Archived Master's Thesis reference implementation** (University of Vaasa, **assessed 4/5**, 115 pp.; supervisors **Prof. Jani Boutellier** and **Timo Mantere**, June 2026). Active development continues in the redesigned successor: **[Edge Voice Assistant](https://github.com/FahadiF/Edge-Voice-Assistant)**.
 >
-> Active development now continues in the successor project:
+> **Measured baseline on RTX 3060 Laptop (6 GB VRAM):** **~3.3 GB** steady-state VRAM · **~1.9 s** per-turn inference (0.49 s Whisper STT, 1.23 s Qwen 2.5 1.5B, 0.15 s Coqui TTS) · **640 ms** `silero-vad` silence endpointing removing **~3.2 s** of fixed listening delay.
 >
-> **➡️ Edge Voice Assistant**
->
-> https://github.com/FahadiF/Edge-Voice-Assistant
->
-> Edge Voice Assistant builds upon the ideas explored in this research while introducing a redesigned architecture aimed at production-quality offline voice interaction, with:
->
-> - Streaming voice interaction
-> - True voice interruption (barge-in)
-> - Modular architecture
-> - Modern model management
-> - Improved developer experience
-> - Desktop and web interfaces
-> - Production-quality engineering
->
-> This repository is preserved as the research reference implementation accompanying the Master's thesis. Keeping the repositories separate preserves the exact implementation evaluated in the thesis while allowing the successor project to evolve independently.
-
+> **Known thesis limitation:** Human-based usability evaluation in this frozen repository was minimal; systematic benchmarking and human evaluation tooling were built out in **[Edge Voice Assistant](https://github.com/FahadiF/Edge-Voice-Assistant)**.
 ---
 
 # Modular-Software-Implementation-Edge-Voice-Chatbot
@@ -206,3 +191,9 @@ The `HEADSET_MODE` constant controls how this is handled:
 | Qwen 2.5-1.5B (fp16) | ~3.0 GB |
 | Coqui TTS | ~150 MB |
 | **Total** | **~3.3 GB** |
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
